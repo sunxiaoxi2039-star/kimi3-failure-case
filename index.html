@@ -12,6 +12,11 @@
   .title { top:40px; left:44px; pointer-events:none; }
   .title .kicker { font-size:11px; letter-spacing:.35em; opacity:.65; text-transform:uppercase; margin-bottom:8px; }
   .title h1 { font-size:clamp(26px,3.5vw,44px); font-weight:800; text-shadow:0 2px 30px rgba(0,0,0,.35); }
+  /* 临摹说明：标题区不挡拖动，只有链接能点；底色垫深，换到浅色天空也看得清 */
+  .credit { font-size:12.5px; line-height:1.65; color:#f1ecea; }
+  .credit a { pointer-events:auto; color:#ffb9cd; text-underline-offset:3px; }
+  .title .credit { max-width:340px; margin-top:14px; padding:9px 13px; border-radius:12px; background:rgba(12,12,18,.72); }
+  #panel .credit { display:none; margin:0 0 12px; }
   .hint { bottom:32px; left:44px; font-size:11px; letter-spacing:.15em; opacity:.5; }
 
   /* ---------- 编辑面板 ---------- */
@@ -42,7 +47,8 @@
   .actions button { flex:1; padding:10px; border-radius:10px; border:0; cursor:pointer; font-size:12.5px; font-weight:600; }
   #regen { background:#f78fb3; color:#2b1220; }
   #reset { background:rgba(255,255,255,.1); color:#fff; }
-  @media (max-width:640px){ .title{left:20px;top:24px} .hint{display:none} #panel{width:84vw} #panel.hidden{transform:translateX(84vw)} }
+  @media (max-width:640px){ .title{left:20px;top:24px} .hint{display:none} #panel{width:84vw} #panel.hidden{transform:translateX(84vw)}
+    #panel .credit{display:block} body:has(#panel:not(.hidden)) .title .credit{display:none} }
 </style>
 </head>
 <body>
@@ -50,12 +56,14 @@
 <div class="ui title">
   <div class="kicker">The Great Sakura · Editor</div>
   <h1>大樱花树</h1>
+  <p class="credit">临摹对象：Meng To 的 ThreeUI Pro 付费组件「Sylva — Sakura Sunset」（<a href="https://threeui.com/hero/sylva/sakura-sunset" target="_blank" rel="noopener">看原作 ↗</a>）。本页代码自己写的，没用原版代码，是一次没做成的复刻。</p>
 </div>
 <div class="ui hint">DRAG TO LOOK · 拖动环视</div>
 <button id="panelToggle" title="收起/展开面板">🎛</button>
 
 <div id="panel">
   <h2>🎛 场景调节器</h2>
+  <p class="credit">临摹对象：Meng To 的 ThreeUI Pro 付费组件「Sylva — Sakura Sunset」（<a href="https://threeui.com/hero/sylva/sakura-sunset" target="_blank" rel="noopener">看原作 ↗</a>）。本页代码自己写的，没用原版代码，是一次没做成的复刻。</p>
   <div class="presets" id="presets"></div>
 
   <details class="sec" open><summary>🌳 树形</summary><div class="body" id="secTree"></div></details>

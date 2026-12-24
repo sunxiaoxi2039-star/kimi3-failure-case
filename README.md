@@ -48,4 +48,4 @@
 
 - 存档时间：2026-08-23
 - 相关资产：ThreeUI 完整免费版 fork 于 `sunxiaoxi2039-star/threeui`；精选档案在 `website-showcase-sites/ideas/threeui/`
-- License：本案例代码 MIT
+- License：本案例代码 MIT（见 [LICENSE](LICENSE)）；临摹的原作归 Meng To，仓里没有原作的代码和素材
